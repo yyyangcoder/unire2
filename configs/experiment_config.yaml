@@ -1,0 +1,17 @@
+experiment:
+  dataset: "MVTec-AD" # 选项: MVTec-AD, MVTec-LOCO, VisA, MVTec-3D, Ped2, BrainMRI, RESC, LiverCT
+  data_path: "./dataset"
+  save_dir: "./saved_results"
+  save_name: "unire2"
+  phase: "train" # 选项: train, test
+
+hardware:
+  device: "cuda:7"
+  
+training:
+  total_epochs: 40
+  batch_size: 8
+  
+data_transforms:
+  input_size: 448
+  crop_size: 392
