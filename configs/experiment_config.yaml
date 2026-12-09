@@ -1,5 +1,4 @@
 experiment:
-  dataset: "MVTec-AD" # 选项: MVTec-AD, MVTec-LOCO, VisA, MVTec-3D, Ped2, BrainMRI, RESC, LiverCT
   data_path: "./dataset"
   save_dir: "./saved_results"
   save_name: "unire2"
